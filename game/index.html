@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby Kampung — Street Soccer</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #0d1f14;
+    height: 100%;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+  }
+  #game {
+    width: min(960px, 100vw);
+    height: auto;
+    aspect-ratio: 960 / 600;
+    display: block;
+    background: #378a43;
+  }
+  #debug {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="600"></canvas>
+<div id="debug" aria-hidden="true"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
